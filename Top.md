@@ -1,1 +1,0 @@
-https://github.com/Sanoobk/CI-CD-Containers-Azure-Kubernetes-Service/wiki#ci-cd-for-containers-using-azure-kubernetes-services-with-application-insights
